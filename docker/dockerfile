@@ -12,4 +12,4 @@ USER coder
 EXPOSE 8080
 
 RUN mkdir -p /home/coder/project
-CMD ["code-server", "--auth ", "none", "--bind-addr", "0.0.0.0:8080", "/home/coder/project"]
+CMD ["code-server", "--auth", "none", "--bind-addr", "0.0.0.0:8080", "/home/coder/project"]
